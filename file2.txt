@@ -1,4 +1,3 @@
-file2.txt:
 The river flowed gently.
  It reflected the moonlight.
  Nearby, an owl hooted.
